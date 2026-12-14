@@ -13,9 +13,11 @@
 ## 🏷️ Recent activities
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#3](https://github.com/PePoDev/aiko/pull/3) in [PePoDev/aiko](https://github.com/PePoDev/aiko)
-2. ❌ Closed PR [#9](https://github.com/PePoDev/corqty/pull/9) in [PePoDev/corqty](https://github.com/PePoDev/corqty)
-3. ❌ Closed PR [#8](https://github.com/PePoDev/corqty/pull/8) in [PePoDev/corqty](https://github.com/PePoDev/corqty)
+1. ❌ Closed PR [#1](https://github.com/PePoDev/PePoDev/pull/1) in [PePoDev/PePoDev](https://github.com/PePoDev/PePoDev)
+2. ❌ Closed PR [#2](https://github.com/PePoDev/PePoDev/pull/2) in [PePoDev/PePoDev](https://github.com/PePoDev/PePoDev)
+3. ❌ Closed PR [#5](https://github.com/PePoDev/PePoDev/pull/5) in [PePoDev/PePoDev](https://github.com/PePoDev/PePoDev)
+4. 🎉 Merged PR [#6](https://github.com/PePoDev/PePoDev/pull/6) in [PePoDev/PePoDev](https://github.com/PePoDev/PePoDev)
+5. 💪 Opened PR [#6](https://github.com/PePoDev/PePoDev/pull/6) in [PePoDev/PePoDev](https://github.com/PePoDev/PePoDev)
 <!--END_SECTION:activity-->
 
 [![github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=pepodev&theme=github-compact&hide_border=true&area=true)](https://github.com/pepodev)
