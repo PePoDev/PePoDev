@@ -2,7 +2,7 @@
 
 [![Banner](images/banner.png)](https://pepo.dev)
 
-- 🔭 I’m currently working at [Zilo](https://www.zilo.co.uk) as an SRE
+- 🔭 I’m currently working at [Zilo](https://www.zilo.co.uk) as a Principal Engineer, Platform & Reliability
 - 💬 Ask me about **Kubernetes, DevOps and Terraform**
 - 🌱 I’m currently learning Rust and Web development 
 - 📫 How to reach me: [@pepodev](https://www.linkedin.com/in/pepodev) on Linkedin
